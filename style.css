@@ -54,12 +54,9 @@ nav {
     display: flex;
     justify-content: space-around;
     align-items: center;
-    gap: 67px;
+    gap: 65px;
     padding: 26px;
     font-size: large;
-    position: sticky;
-    top: 0;
-    z-index: 1000;
 }
 
 nav a {
