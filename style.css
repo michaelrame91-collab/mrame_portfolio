@@ -54,7 +54,7 @@ nav {
     display: flex;
     justify-content: space-around;
     align-items: center;
-    gap: 65px;
+    gap: 58px;
     padding: 26px;
     font-size: large;
 }
